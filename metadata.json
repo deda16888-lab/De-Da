@@ -1,0 +1,8 @@
+{
+  "name": "Talenta KH — Recruiter CV Workspace",
+  "description": "Bilingual English and Khmer recruiter workspace for batch CV extraction, side-by-side verification, candidate search, duplicate detection, and multi-sheet Excel export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
